@@ -1,0 +1,6 @@
+[package]
+name = "rust-newsletter-cli-6950"
+version = "0.1.4"
+edition = "2021"
+
+[dependencies]
